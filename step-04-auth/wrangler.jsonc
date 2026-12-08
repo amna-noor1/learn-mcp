@@ -1,0 +1,17 @@
+{
+  "name": "learn-mcp-step-04",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-06",
+  "alias": {
+    "zod/v4": "zod"
+  },
+  "vars": {
+    "BETTER_AUTH_URL": "https://learn-mcp-step-04.amna-noor.workers.dev"
+  },
+  "kv_namespaces": [
+    { "binding": "NOTES", "id": "7c5678057a2b4b6f9455ac50da03d04c" }
+  ],
+  "d1_databases": [
+    { "binding": "DB", "database_name": "learn-mcp-step-04-auth", "database_id": "e45dad89-7874-4e66-9fdb-f15e9f4ecc75" }
+  ]
+}
