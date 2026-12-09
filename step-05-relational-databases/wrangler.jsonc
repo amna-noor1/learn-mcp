@@ -1,0 +1,19 @@
+{
+  "name": "learn-mcp-step-05",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-06",
+  "compatibility_flags": ["nodejs_compat"],
+  "alias": {
+    "zod/v4": "zod"
+  },
+  "vars": {
+    "BETTER_AUTH_URL": "https://learn-mcp-step-05.amna-noor.workers.dev"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "learn-mcp-step-05-auth",
+      "database_id": "e9105b01-430a-4518-9694-107d9ff9f610"
+    }
+  ]
+}
