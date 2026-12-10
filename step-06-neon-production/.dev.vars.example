@@ -1,0 +1,2 @@
+DATABASE_URL=postgresql://user:password@host/dbname?sslmode=require
+APP_DATABASE_URL=postgresql://stockroom_app:password@host/dbname?sslmode=require

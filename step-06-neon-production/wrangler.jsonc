@@ -1,0 +1,28 @@
+{
+  "name": "learn-mcp-step-06",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-10",
+  "compatibility_flags": ["nodejs_compat"],
+  "alias": {
+    "zod/v4": "zod"
+  },
+  "vars": {
+    "BETTER_AUTH_URL": "https://learn-mcp-step-06.amna-noor.workers.dev"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "learn-mcp-step-06-auth",
+      "database_id": "027810a0-c55f-4efe-8aa1-1f669d4f58b0"
+    }
+  ],
+  // node scripts/create-hyperdrive.mjs replaces c195ee17d1fd4d0ab13498eb7d88d30f.
+  // Do not put a database URL in this file. For local dev, set
+  // CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE in .dev.vars.
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "c195ee17d1fd4d0ab13498eb7d88d30f"
+    }
+  ]
+}
