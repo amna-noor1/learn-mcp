@@ -1,0 +1,14 @@
+DATABASE_URL=postgresql://user:password@host/dbname?sslmode=require
+APP_DATABASE_URL=postgresql://stockroom_app:password@host/dbname?sslmode=require
+DEDICATED_DATABASE_URL=postgresql://user:password@dedicated-host/dbname?sslmode=require
+DEDICATED_APP_DATABASE_URL=postgresql://stockroom_app:password@dedicated-host/dbname?sslmode=require
+CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE=postgresql://stockroom_app:password@host/dbname?sslmode=require
+CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE_ENTERPRISE=postgresql://stockroom_app:password@dedicated-host/dbname?sslmode=require
+# Optional notes only. The Worker does not read these.
+# The company owner signs in and opens /company-sso. Do not pass the client secret to a tool.
+SSO_PROVIDER_ID=
+SSO_ISSUER=
+SSO_DOMAIN=
+SSO_CLIENT_ID=
+SSO_CLIENT_SECRET=
+SSO_ORGANIZATION_ID=
