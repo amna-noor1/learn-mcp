@@ -1,0 +1,43 @@
+{
+  "name": "step-08-semantic-search-pgvector",
+  "version": "1.0.0",
+  "description": "Stockroom's multi-tenant sales MCP server with pgvector search that cites a passage or abstains.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node scripts/check-org-filter.mjs --self-test && node scripts/check-tool-inputs.mjs && node scripts/check-db-scripts.mjs && vitest run",
+    "eval:retrieval": "vitest run test/tenancy/retrieval-eval.test.ts",
+    "embed": "vitest run --config vitest.live.config.ts test/tenancy/embed-live.live.ts",
+    "explain:search": "vitest run --config vitest.live.config.ts test/tenancy/explain-search.live.ts",
+    "typecheck": "tsc --noEmit",
+    "dev": "cf dev",
+    "build": "cf build",
+    "deploy": "cf deploy",
+    "migrate": "node db/migrate.mjs",
+    "migrate:all": "node db/migrate-all.mjs",
+    "setup:connector": "node db/setup-connector.mjs",
+    "hyperdrive": "node scripts/create-hyperdrive.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@better-auth/cimd": "^1.7.30",
+    "@better-auth/mcp": "^1.7.30",
+    "@better-auth/sso": "^1.7.30",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "agents": "^0.35.0",
+    "better-auth": "^1.7.30",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.14",
+    "@types/node": "^24.10.1",
+    "@types/pg": "^8.15.6",
+    "cf": "^1.1.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4",
+    "wrangler": "^4.171.0"
+  }
+}

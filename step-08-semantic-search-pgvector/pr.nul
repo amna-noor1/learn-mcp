@@ -1,0 +1,1 @@
+{"resource":"https://learn-mcp-step-08.amna-noor.workers.dev/mcp","authorization_servers":["https://learn-mcp-step-08.amna-noor.workers.dev/api/auth"],"bearer_methods_supported":["header"],"scopes_supported":["openid","profile","email","offline_access"]}
