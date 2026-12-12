@@ -1,0 +1,7 @@
+{
+  "questions": [
+    { "question": "NB-A5", "name": "Notebook A5" },
+    { "question": "USB-HUB", "name": "USB Hub" },
+    { "question": "CHAIR-01", "name": "Office Chair" }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "companies": [
+    {
+      "id": "shared",
+      "orgId": "Uza6OeEHWNTmvJYroX7dFTgveosZA5BI",
+      "questions": [
+        {
+          "question": "How large a discount can a salesperson give a returning customer?",
+          "document": "discounts",
+          "line": 1
+        },
+        {
+          "question": "How many days do I have to return unopened goods for a full refund?",
+          "document": "returns",
+          "line": 1
+        },
+        {
+          "question": "Can a new customer buy on credit?",
+          "document": "credit",
+          "line": 2
+        },
+        {
+          "question": "What happens when an account is overdue by more than 15 days?",
+          "document": "credit",
+          "line": 3
+        },
+        {
+          "question": "Who must give written approval for a discount above the company limit?",
+          "document": "discounts",
+          "line": 3
+        },
+        {
+          "question": "What is on the staff canteen menu this Friday?",
+          "abstain": true
+        }
+      ]
+    },
+    {
+      "id": "dedicated",
+      "orgId": "JpnfPwPaeNL1xC45ckp9yqSnDdHI4RLP",
+      "questions": [
+        {
+          "question": "How large a discount can a salesperson give a returning customer?",
+          "document": "discounts",
+          "line": 1
+        },
+        {
+          "question": "Can a customer return opened items?",
+          "document": "returns",
+          "line": 2
+        },
+        {
+          "question": "How many days of credit does an approved customer get?",
+          "document": "credit",
+          "line": 1
+        },
+        {
+          "question": "When are credit limits reviewed?",
+          "document": "credit",
+          "line": 4
+        },
+        {
+          "question": "Does a new customer receive a discount on the first order?",
+          "document": "discounts",
+          "line": 2
+        },
+        {
+          "question": "What is the office wifi password for guests?",
+          "abstain": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "learn-mcp-step-09",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-12",
+  // Workers AI embeddings. Questions and passages both use @cf/baai/bge-m3.
+  "ai": {
+    "binding": "AI"
+  },
+  "alias": {
+    "zod/v4": "zod"
+  },
+  "vars": {
+    "BETTER_AUTH_URL": "https://learn-mcp-step-09.amna-noor.workers.dev"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "learn-mcp-step-09-auth",
+      "database_id": "9fb13531-4ca7-4303-a6ce-08a0e98d8450"
+    }
+  ],
+  // Settings cache only. Every key is built with tenantKey(), for example org:<orgId>:settings.
+  "kv_namespaces": [
+    {
+      "binding": "SETTINGS",
+      "id": "f08756ca6b1f4334b9d7a2e040c1606b"
+    }
+  ],
+  // node scripts/create-hyperdrive.mjs shared
+  // node scripts/create-hyperdrive.mjs dedicated
+  // Both configs are created with query caching off. Do not put a database URL here.
+  // Local dev can set CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE
+  // and CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE_ENTERPRISE in the process environment.
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "3f9b61caa87247c0a31f32f3172aa88a"
+    },
+    {
+      "binding": "HYPERDRIVE_ENTERPRISE",
+      "id": "7419f54a6a634f0b8bb03ac326b25c96"
+    }
+  ]
+}
