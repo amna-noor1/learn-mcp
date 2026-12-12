@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "noEmit": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+    "lib": ["ES2022", "DOM"],
+    "jsx": "react-jsx",
+    "forceConsistentCasingInFileNames": true
+  },
+    "include": ["src/**/*.ts", "test/**/*.ts", "test/**/*.tsx", "widgets/**/*.ts", "widgets/**/*.tsx", "vitest.config.ts", "vitest.live.config.ts", "cloudflare.config.ts", "wrangler.config.ts"]
+}

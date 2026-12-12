@@ -1,0 +1,56 @@
+{
+  "name": "learn-mcp-step-11",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-12",
+  "compatibility_flags": ["nodejs_compat"],
+  // Workers AI embeddings. Questions and passages both use @cf/baai/bge-m3.
+  "ai": {
+    "binding": "AI"
+  },
+  "alias": {
+    "zod/v4": "zod"
+  },
+  "vars": {
+    "BETTER_AUTH_URL": "https://learn-mcp-step-11.amna-noor.workers.dev"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "learn-mcp-step-11-auth",
+      "database_id": "5bce2029-c7be-4596-ad2a-847534530b2e"
+    }
+  ],
+  // Settings cache only. Every key is built with tenantKey(), for example org:<orgId>:settings.
+  "kv_namespaces": [
+    {
+      "binding": "SETTINGS",
+      "id": "04cb6e5a6c82407796cb6528702e160b"
+    }
+  ],
+  // node scripts/create-hyperdrive.mjs shared
+  // node scripts/create-hyperdrive.mjs dedicated
+  // Both configs are created with query caching off. Do not put a database URL here.
+  // Local dev can set CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE
+  // and CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE_ENTERPRISE in the process environment.
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "b59cf52fde8a483386b92ac8ea463521"
+    }
+  ],
+  // One UserState object per signed-in user. The name is built in code with tenantObjectName.
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "USER_STATE",
+        "class_name": "UserState"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1-user-state",
+      "new_sqlite_classes": ["UserState"]
+    }
+  ]
+}
