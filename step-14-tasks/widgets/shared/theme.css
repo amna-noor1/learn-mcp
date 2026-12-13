@@ -1,0 +1,96 @@
+:root {
+  color-scheme: light dark;
+  font: 14px/1.45 system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: light-dark(#ffffff, #161616);
+  color: light-dark(#1b1b1b, #f3f3f3);
+}
+
+.screen {
+  padding: 12px;
+}
+
+.screen.theme-light {
+  background: #ffffff;
+  color: #1b1b1b;
+}
+
+.screen.theme-dark {
+  background: #161616;
+  color: #f3f3f3;
+}
+
+h1 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+p {
+  margin: 0 0 8px;
+}
+
+.status {
+  margin: 0;
+}
+
+.error {
+  color: light-dark(#8a1f11, #ffb4a8);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 6px 8px;
+  border-bottom: 1px solid light-dark(#dddddd, #333333);
+}
+
+.bars {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bars li {
+  display: grid;
+  grid-template-columns: minmax(80px, 1fr) 2fr auto;
+  gap: 8px;
+  align-items: center;
+  margin: 6px 0;
+}
+
+.bar {
+  display: block;
+  height: 10px;
+  border-radius: 4px;
+  background: light-dark(#0b6e4f, #7dcea0);
+}
+
+form {
+  display: grid;
+  gap: 8px;
+  max-width: 28rem;
+}
+
+label {
+  display: grid;
+  gap: 4px;
+}
+
+input,
+select,
+button {
+  font: inherit;
+  padding: 6px 8px;
+}
+
+button {
+  width: fit-content;
+}
