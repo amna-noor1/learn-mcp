@@ -1,0 +1,45 @@
+import { registerAppResource, RESOURCE_MIME_TYPE } from "@modelcontextprotocol/ext-apps/server";
+import type { McpServer } from "@modelcontextprotocol/server";
+import { orderFormHtml, ordersTableHtml, salesChartHtml } from "./generated/widget-html";
+
+export const ORDERS_TABLE_URI = "ui://stockroom/orders-table.html";
+export const SALES_CHART_URI = "ui://stockroom/sales-chart.html";
+export const ORDER_FORM_URI = "ui://stockroom/order-form.html";
+
+const widgets = [
+  {
+    name: "Orders table",
+    uri: ORDERS_TABLE_URI,
+    description:
+      "Orders table for the signed-in company. Use it when the user wants to see a list of orders. The page shows only the rows the list_orders tool returned.",
+    html: ordersTableHtml,
+  },
+  {
+    name: "Sales chart",
+    uri: SALES_CHART_URI,
+    description:
+      "Sales chart for the signed-in company. Use it when the user wants totals or a chart. The page shows only the summary the get_sales_summary tool returned.",
+    html: salesChartHtml,
+  },
+  {
+    name: "Order form",
+    uri: ORDER_FORM_URI,
+    description:
+      "Order form for the signed-in company. The form calls create_order through the host. It cannot name a company. The server uses the signed-in company and checks the role again.",
+    html: orderFormHtml,
+  },
+];
+
+export function registerWidgetResources(server: McpServer): void {
+  for (const widget of widgets) {
+    registerAppResource(server, widget.name, widget.uri, { description: widget.description }, async () => ({
+      contents: [
+        {
+          uri: widget.uri,
+          mimeType: RESOURCE_MIME_TYPE,
+          text: widget.html,
+        },
+      ],
+    }));
+  }
+}
