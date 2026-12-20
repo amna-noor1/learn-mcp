@@ -9,6 +9,7 @@ I connected https://learn-mcp-step-15.amna-noor.workers.dev/mcp in Claude and te
 - A wrong run id (00000000-0000-4000-8000-000000000000) returned "Report was not found for this company."
 - Before the fix, list_recent_events returned only a count to the model, so Claude could not read the events. I fixed this so the text result now contains a compact list.
 - I connected the same server in ChatGPT and called list_recent_events with limit 10. It listed the same 5 events with their types, event IDs and allowed fields (4 order.created and 1 sales.threshold_reached), and a wrong run id returned "Report was not found for this company."
+- Live threshold set back to the default of 10,000 PKR after testing. I checked it with get_sales_threshold in Claude.
 
 Not tested by hand: a second company (company isolation is covered by the automated tests only) and the Events methods events/list, events/poll and events/subscribe, because Claude does not support the Events extension and ChatGPT supports webhook delivery only.
 
