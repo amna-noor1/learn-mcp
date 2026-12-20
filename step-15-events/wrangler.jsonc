@@ -1,0 +1,97 @@
+{
+	"name": "learn-mcp-step-15",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-12-16",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"ai": {
+		"binding": "AI"
+	},
+	"alias": {
+		"zod/v4": "zod"
+	},
+	"vars": {
+		"BETTER_AUTH_URL": "https://learn-mcp-step-15.amna-noor.workers.dev"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "learn-mcp-step-13-auth",
+			"database_id": "aafef524-8588-4766-b9c8-c30b33565296"
+		}
+	],
+	"kv_namespaces": [
+		{
+			"binding": "SETTINGS",
+			"id": "c111727d05a0456b81aaebe3e6122da8"
+		}
+	],
+	"hyperdrive": [
+		{
+			"binding": "HYPERDRIVE",
+			"id": "b59cf52fde8a483386b92ac8ea463521"
+		}
+	],
+	"queues": {
+		"producers": [
+			{
+				"binding": "ORDER_IMPORTS",
+				"queue": "learn-mcp-step-15-order-imports"
+			},
+			{
+				"binding": "EVENTS_QUEUE",
+				"queue": "learn-mcp-step-15-events"
+			}
+		],
+		"consumers": [
+			{
+				"queue": "learn-mcp-step-15-order-imports",
+				"max_batch_size": 5,
+				"max_batch_timeout": 5,
+				"max_retries": 3,
+				"dead_letter_queue": "learn-mcp-step-15-order-imports-dlq"
+			},
+			{
+				"queue": "learn-mcp-step-15-order-imports-dlq",
+				"max_batch_size": 10,
+				"max_batch_timeout": 5
+			},
+			{
+				"queue": "learn-mcp-step-15-events",
+				"max_batch_size": 10,
+				"max_batch_timeout": 5,
+				"max_retries": 3,
+				"dead_letter_queue": "learn-mcp-step-15-events-dlq"
+			},
+			{
+				"queue": "learn-mcp-step-15-events-dlq",
+				"max_batch_size": 10,
+				"max_batch_timeout": 5
+			}
+		]
+	},
+	"workflows": [
+		{
+			"name": "learn-mcp-step-15-generate-sales-report",
+			"binding": "SALES_REPORT",
+			"class_name": "GenerateSalesReport"
+		}
+	],
+	"durable_objects": {
+		"bindings": [
+			{
+				"name": "USER_STATE",
+				"class_name": "UserState"
+			}
+		]
+	},
+	"migrations": [
+		{
+			"tag": "v1-user-state",
+			"new_sqlite_classes": [
+				"UserState"
+			]
+		}
+	]
+}

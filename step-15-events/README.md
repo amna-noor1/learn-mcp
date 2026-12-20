@@ -65,7 +65,7 @@ Two events on the sales server: `order.created` (order ID, total and customer na
 
 ## Prerequisites
 
-- [Step 14](../step-14-tasks/)
+- [Step 14](../step-15-events/)
 - The tools and accounts listed in the [main README](../README.md#prerequisites)
 
 ## Build it with Claude Code
@@ -240,4 +240,4 @@ Submit through your **fork**, following [SUBMITTING.md](../SUBMITTING.md). ⛔ D
 
 ---
 
-← [Step 14: Long-Running Work with Tasks](../step-14-tasks/) · [Roadmap](../README.md#roadmap) · [Step 16: Security Hardening for MCP Servers](../step-16-security-hardening/) →
+← [Step 14: Long-Running Work with Tasks](../step-15-events/) · [Roadmap](../README.md#roadmap) · [Step 16: Security Hardening for MCP Servers](../step-16-security-hardening/) →
